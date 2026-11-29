@@ -259,3 +259,57 @@ Frases de story usadas nesta semana: as 5 acima. Trocas de story usadas: leite n
 Ideias do banco já usadas nesta semana: Black Friday na cozinha · antes e depois pressão x panela comum (carne de panela).
 
 Ideias novas pro banco: ceia de Natal pra pouca gente (dezembro) · mito ou verdade "sal no começo endurece o feijão" · arroz de forno com sobra · marmita da semana no domingo · farofa de sobra.
+
+## Medição da semana 23/11 a 29/11/2026 (tarefa de domingo 29/11)
+
+Fonte: Trypost (get-channel-insights e list-channel-publications, 23/11 a 29/11). Seguidores: 31 → 31 (0). Alcance somado: 122 (semana anterior 112 pela mesma ferramenta). Visualizações: 163 (antes 179). Curtidas: 4. Comentários: 0. Salvamentos: 0. Compartilhamentos: 0. Visitas ao perfil: 0. De novo nenhum reel na semana (vagas das 14:31 vazias).
+
+| Post | Formato | Alcance | Visualiz. | Curtidas | Coment. | Salv. | Compart. |
+|---|---|---|---|---|---|---|---|
+| 39 carne de panela | carrossel | 4 | 8 | 1 | 0 | 0 | 0 |
+| 38 tinha isso (foto) | carrossel | 4 | 10 | 0 | 0 | 0 | 0 |
+| 36 mexidão | carrossel | 4 | 9 | 0 | 0 | 0 | 0 |
+| 35 óleo no macarrão | carrossel | 3 | 8 | 0 | 0 | 0 | 0 |
+| 37 bife duro | carrossel | 2 | 4 | 0 | 0 | 0 | 0 |
+| 41 Black Friday | carrossel | 2 | 2 | 1 | 0 | 0 | 0 |
+| 43 prato do sábado | carrossel | 2 | 2 | 0 | 0 | 0 | 0 |
+| 40 sobrou feijão | carrossel | 1 | 1 | 1 | 0 | 0 | 0 |
+| 42 pizza de frigideira | carrossel | 1 | 1 | 1 | 0 | 0 | 0 |
+| 44 receita dobrada (foto) | carrossel | saiu 29/11 17:40, sem dado ainda | | | | | |
+| Stories (13 com dado) | story | 5 a 10 cada | 5 a 15 | sem dado | 0 | sem dado | 0 |
+
+Melhor story: s05 frase "Fala o que tem na geladeira." (alcance 10, 12 visualizações). As frases e fichas das 11:10 seguem rendendo um pouco mais que os de anúncio.
+
+**Leitura:** o perfil continua preso nos 31 seguidores; sem reel não entra gente nova. No feed, os que mais seguraram foram antes e depois sem pressão (39), sobra que vira prato (36) e mecanismo com o que tem na geladeira (38). Oferta (43) e data comercial (41) ficaram no fundo pela segunda semana seguida.
+
+**Decisão da semana 30/11:** metade nas linhas que seguraram, com ângulo novo: sobra que vira prato (46 arroz de forno, 49 farofa, 50 pão amanhecido), antes e depois sem forno/pressão (47 pudim na pressão) e mecanismo (48 as 3 coisas que cê conta). O resto variado com dezembro: 45 mito do sal no feijão, 51 ceia pra 4, 52 comunidade da ceia, 53 galinhada de sábado, 54 marmita da semana. Oferta fica só no card final e no story de sábado (oferta como post inteiro foi o pior duas semanas seguidas). Recado pro Matheus: sem reel o alcance não sai do lugar.
+
+## Semana 30/11 a 06/12/2026 (tarefa semanal de 29/11)
+
+| Quando | Formato | Capa | Fundo da capa | Tema / gancho | Pasta no repo |
+|---|---|---|---|---|---|
+| Seg 30/11 12:40 | Carrossel 6 | carimbo MITO | creme | Sal no começo endurece o feijão (o que atrasa: feijão velho e tomate cedo) | nuprato/posts/2026-11-30-45-sal-feijao |
+| Seg 30/11 18:40 | Carrossel 6 | texto gigante + pílula Sobrou arroz | grafite | Arroz de ontem vira arroz de forno (ou frigideira tampada) | nuprato/posts/2026-11-30-46-arroz-de-forno |
+| Ter 01/12 14:31 | vaga | vídeo de receita do Matheus | | | |
+| Ter 01/12 18:40 | Carrossel 7 | antes e depois (duas fichas) | papel | Sem forno? Pudim na pressão (1h a 1h30 x 20 min) | nuprato/posts/2026-12-01-47-pudim-pressao |
+| Qua 02/12 12:40 | Carrossel 6 | número gigante (3) | verde | 3 coisas que cê conta pro NuPrato (mecanismo) | nuprato/posts/2026-12-02-48-tres-coisas |
+| Qua 02/12 18:40 | Carrossel 7 | ficha de papel + pílula Sobrou? | papel | Farofa de sobra | nuprato/posts/2026-12-02-49-farofa-de-sobra |
+| Qui 03/12 14:31 | vaga | vídeo de receita do Matheus | | | |
+| Qui 03/12 18:40 | Carrossel 6 | busca do Google | grafite | O que fazer com pão amanhecido (rabanada, torrada, farinha de rosca) | nuprato/posts/2026-12-03-50-pao-amanhecido |
+| Sex 04/12 12:40 | Carrossel 6 | texto gigante + pílula Dezembro | creme | Ceia pra 4 sem sobrar a semana inteira | nuprato/posts/2026-12-04-51-ceia-pra-4 |
+| Sex 04/12 18:40 | Carrossel 5 | ficha (caixas vazias) + pílula Comenta aí | verde | Na sua ceia não pode faltar... (comunidade) | nuprato/posts/2026-12-04-52-ceia-nao-falta |
+| Sáb 05/12 10:40 | Carrossel 7 | número gigante (1) + pílula Sábado | creme | 1 panela só: galinhada | nuprato/posts/2026-12-05-53-galinhada |
+| Sáb 05/12 14:31 | vaga | vídeo de receita do Matheus | | | |
+| Dom 06/12 17:40 | Carrossel 7 | texto gigante + pílula Domingo | verde | Marmita da semana (geladeira até 3 dias, resto no congelador) | nuprato/posts/2026-12-06-54-marmita-semana |
+
+Nenhum carrossel com foto nesta semana: a Kairogen estava com 0 crédito em 29/11 e não sobrou cena inédita. Pra voltar a ter foto, precisa recarregar a Kairogen.
+
+Stories (nuprato/stories/2026-11-30): seg 11:10 s01 frase "Feijão bom começa cedo." · seg 17:10 s02 capa do 45 · ter 11:10 s03 ficha "Sem cebola?" · ter 17:10 s04 capa do 47 · qua 11:10 s05 frase "Fala o prato como cê chama." · qua 17:10 s06 capa do 48 · qui 11:10 s07 ficha "Sem limão pro tempero?" (vinagre) · qui 17:10 s08 capa do 50 · sex 11:10 s09 frase "Ceia boa é a que cabe na mesa." · sex 17:10 s10 capa do 51 · sáb 09:10 s11 oferta com selo "Escolhe a receita do fim de semana. A 1ª receita guiada é grátis." · sáb 18:10 s12 capa do 53 · dom 10:10 s13 ficha "Sem açafrão?" (colorau) · dom 18:10 s14 frase "Marmita pronta, semana leve."
+
+Frases de story usadas nesta semana: as 5 acima. Trocas de story usadas: cebola, limão, açafrão.
+
+Último número de post usado: 54. Últimas 3 capas: ficha (52), número (53), texto gigante verde (54). Grade: 54 foi escuro, o 55 abre claro.
+
+Ideias do banco já usadas nesta semana: mito "sal no começo endurece o feijão" · arroz de forno com sobra · marmita da semana no domingo · farofa de sobra · ceia de Natal pra pouca gente.
+
+Ideias novas pro banco: panetone/chocotone que sobrou (pós-Natal) · ceia de Ano-Novo com lentilha · salpicão sem maionese pesada · mito ou verdade "congelar arroz estraga" · rabanada na air fryer.
