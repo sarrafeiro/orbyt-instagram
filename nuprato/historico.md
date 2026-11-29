@@ -282,34 +282,32 @@ Melhor story: s05 frase "Fala o que tem na geladeira." (alcance 10, 12 visualiza
 
 **Leitura:** o perfil continua preso nos 31 seguidores; sem reel não entra gente nova. No feed, os que mais seguraram foram antes e depois sem pressão (39), sobra que vira prato (36) e mecanismo com o que tem na geladeira (38). Oferta (43) e data comercial (41) ficaram no fundo pela segunda semana seguida.
 
-**Decisão da semana 30/11:** metade nas linhas que seguraram, com ângulo novo: sobra que vira prato (46 arroz de forno, 49 farofa, 50 pão amanhecido), antes e depois sem forno/pressão (47 pudim na pressão) e mecanismo (48 as 3 coisas que cê conta). O resto variado com dezembro: 45 mito do sal no feijão, 51 ceia pra 4, 52 comunidade da ceia, 53 galinhada de sábado, 54 marmita da semana. Oferta fica só no card final e no story de sábado (oferta como post inteiro foi o pior duas semanas seguidas). Recado pro Matheus: sem reel o alcance não sai do lugar.
+**Decisão da semana 30/11 (revista em 29/11 à noite pelo Matheus):** a tarefa tinha agendado uma semana na linha antiga (sobra, pudim na pressão, galinhada, marmita). O Matheus reprovou: "tá indo numa linha muito de cozinha pobre e gente pobre" e pediu cozinha de pessoa rica, bem organizada, inovando nas receitas, com ingrediente sofisticado liberado e fotos pela Runway. Os 24 agendados foram apagados do Trypost e a semana foi refeita. Do sinal dos números ficou: mecanismo com o que tem na geladeira (48), antes e depois (49), mito ou verdade (45) e oferta só no card final e no story de sábado (oferta como post inteiro foi o pior duas semanas seguidas).
 
-## Semana 30/11 a 06/12/2026 (tarefa semanal de 29/11)
+## Semana 30/11 a 06/12/2026 (tarefa de 29/11, refeita na LINHA NOVA)
+
+Linha nova a partir daqui (Matheus, 29/11): cozinha de apartamento de alto padrão, organizada, receitas diferentes, ingrediente sofisticado liberado. Fotos geradas na Runway (nano-banana-pro, 3:4, 2K, 20 créditos cada): miseenplace v1 (reprovada: celular com app na mão) e v2, salmao, file, ceia, ossobuco, burrata, ovosturcos. 8 imagens, 160 créditos; saldo Runway depois: 1847. Arquivos em nuprato/tiktok/cenas/runway__cena__*. Kairogen segue com 0 crédito.
 
 | Quando | Formato | Capa | Fundo da capa | Tema / gancho | Pasta no repo |
 |---|---|---|---|---|---|
-| Seg 30/11 12:40 | Carrossel 6 | carimbo MITO | creme | Sal no começo endurece o feijão (o que atrasa: feijão velho e tomate cedo) | nuprato/posts/2026-11-30-45-sal-feijao |
-| Seg 30/11 18:40 | Carrossel 6 | texto gigante + pílula Sobrou arroz | grafite | Arroz de ontem vira arroz de forno (ou frigideira tampada) | nuprato/posts/2026-11-30-46-arroz-de-forno |
+| Seg 30/11 12:40 | Carrossel 6 | carimbo MITO | creme | Risoto tem que mexer sem parar (mantecatura) | nuprato/posts/2026-11-30-45-risoto-mito |
+| Seg 30/11 18:40 | Carrossel 6 com foto | foto (miseenplace v2) | escuro | Cozinha organizada começa antes do fogo (mise en place) | nuprato/posts/2026-11-30-46-mise-en-place |
 | Ter 01/12 14:31 | vaga | vídeo de receita do Matheus | | | |
-| Ter 01/12 18:40 | Carrossel 7 | antes e depois (duas fichas) | papel | Sem forno? Pudim na pressão (1h a 1h30 x 20 min) | nuprato/posts/2026-12-01-47-pudim-pressao |
-| Qua 02/12 12:40 | Carrossel 6 | número gigante (3) | verde | 3 coisas que cê conta pro NuPrato (mecanismo) | nuprato/posts/2026-12-02-48-tres-coisas |
-| Qua 02/12 18:40 | Carrossel 7 | ficha de papel + pílula Sobrou? | papel | Farofa de sobra | nuprato/posts/2026-12-02-49-farofa-de-sobra |
+| Ter 01/12 18:40 | Carrossel 7 (foto no card 2) | ficha + pílula Entrada em 20 minutos | papel | Burrata com tomate assado | nuprato/posts/2026-12-01-47-burrata |
+| Qua 02/12 12:40 | Carrossel 6 com foto | foto (salmao) | escuro | Tinha salmão, aspargos e meio limão (mecanismo) | nuprato/posts/2026-12-02-48-salmao |
+| Qua 02/12 18:40 | Carrossel 6 | antes e depois (duas fichas) | papel | Carbonara não leva creme de leite | nuprato/posts/2026-12-02-49-carbonara |
 | Qui 03/12 14:31 | vaga | vídeo de receita do Matheus | | | |
-| Qui 03/12 18:40 | Carrossel 6 | busca do Google | grafite | O que fazer com pão amanhecido (rabanada, torrada, farinha de rosca) | nuprato/posts/2026-12-03-50-pao-amanhecido |
-| Sex 04/12 12:40 | Carrossel 6 | texto gigante + pílula Dezembro | creme | Ceia pra 4 sem sobrar a semana inteira | nuprato/posts/2026-12-04-51-ceia-pra-4 |
-| Sex 04/12 18:40 | Carrossel 5 | ficha (caixas vazias) + pílula Comenta aí | verde | Na sua ceia não pode faltar... (comunidade) | nuprato/posts/2026-12-04-52-ceia-nao-falta |
-| Sáb 05/12 10:40 | Carrossel 7 | número gigante (1) + pílula Sábado | creme | 1 panela só: galinhada | nuprato/posts/2026-12-05-53-galinhada |
+| Qui 03/12 18:40 | Carrossel 7 com foto | foto (file) | escuro | Jantar pra impressionar em 30 minutos: filé ao vinho | nuprato/posts/2026-12-03-50-file-ao-vinho |
+| Sex 04/12 12:40 | Carrossel 6 | número gigante (3) | creme | 3 técnicas de chef (selar, emulsionar, manteiga gelada) | nuprato/posts/2026-12-04-51-tres-tecnicas |
+| Sex 04/12 18:40 | Carrossel 6 com foto | foto (ceia) | escuro | Esse ano a ceia vai ser diferente? (comunidade) | nuprato/posts/2026-12-04-52-ceia-diferente |
+| Sáb 05/12 10:40 | Carrossel 7 (foto no card 2) | texto gigante + pílula Brunch de sábado | creme | Ovos turcos, com oferta no card 6 | nuprato/posts/2026-12-05-53-ovos-turcos |
 | Sáb 05/12 14:31 | vaga | vídeo de receita do Matheus | | | |
-| Dom 06/12 17:40 | Carrossel 7 | texto gigante + pílula Domingo | verde | Marmita da semana (geladeira até 3 dias, resto no congelador) | nuprato/posts/2026-12-06-54-marmita-semana |
+| Dom 06/12 17:40 | Carrossel 8 com foto | foto (ossobuco) | escuro | Ossobuco de domingo na panela de pressão | nuprato/posts/2026-12-06-54-ossobuco |
 
-Nenhum carrossel com foto nesta semana: a Kairogen estava com 0 crédito em 29/11 e não sobrou cena inédita. Pra voltar a ter foto, precisa recarregar a Kairogen.
+Posts com foto (46, 47, 48, 50, 52, 53, 54) foram com `is_ai_generated`.
 
-Stories (nuprato/stories/2026-11-30): seg 11:10 s01 frase "Feijão bom começa cedo." · seg 17:10 s02 capa do 45 · ter 11:10 s03 ficha "Sem cebola?" · ter 17:10 s04 capa do 47 · qua 11:10 s05 frase "Fala o prato como cê chama." · qua 17:10 s06 capa do 48 · qui 11:10 s07 ficha "Sem limão pro tempero?" (vinagre) · qui 17:10 s08 capa do 50 · sex 11:10 s09 frase "Ceia boa é a que cabe na mesa." · sex 17:10 s10 capa do 51 · sáb 09:10 s11 oferta com selo "Escolhe a receita do fim de semana. A 1ª receita guiada é grátis." · sáb 18:10 s12 capa do 53 · dom 10:10 s13 ficha "Sem açafrão?" (colorau) · dom 18:10 s14 frase "Marmita pronta, semana leve."
+Stories (nuprato/stories/2026-11-30): seg 11:10 s01 frase "Cozinha organizada, semana leve." · seg 17:10 s02 capa do 45 · ter 11:10 s03 ficha "Sem vinho branco pro risoto?" (caldo + limão) · ter 17:10 s04 capa do 47 · qua 11:10 s05 frase "Fala o que tem. Ele monta o jantar." · qua 17:10 s06 capa do 48 · qui 11:10 s07 ficha "Sem pinoli pro pesto?" (castanha de caju ou nozes) · qui 17:10 s08 capa do 50 · sex 11:10 s09 frase "Ceia nova, tradição mantida." · sex 17:10 s10 capa do 51 · sáb 09:10 s11 oferta com selo "Escolhe o brunch do sábado. A 1ª receita guiada é grátis." · sáb 18:10 s12 capa do 53 · dom 10:10 s13 ficha "Sem parmesão?" (grana padano ou pecorino) · dom 18:10 s14 frase "Semana nova, receita nova."
 
-Frases de story usadas nesta semana: as 5 acima. Trocas de story usadas: cebola, limão, açafrão.
+Último número de post usado: 54. Últimas 3 capas: foto (52), texto gigante (53), foto (54). Grade: 54 foi escuro, o 55 abre claro.
 
-Último número de post usado: 54. Últimas 3 capas: ficha (52), número (53), texto gigante verde (54). Grade: 54 foi escuro, o 55 abre claro.
-
-Ideias do banco já usadas nesta semana: mito "sal no começo endurece o feijão" · arroz de forno com sobra · marmita da semana no domingo · farofa de sobra · ceia de Natal pra pouca gente.
-
-Ideias novas pro banco: panetone/chocotone que sobrou (pós-Natal) · ceia de Ano-Novo com lentilha · salpicão sem maionese pesada · mito ou verdade "congelar arroz estraga" · rabanada na air fryer.
+Ideias novas pro banco (linha nova): tábua de frios montada em casa · risoto de limão-siciliano com camarão · steak tartare? (cru: só com aviso de segurança, na dúvida não) · polvo na pressão · panna cotta · drinks sem álcool pra ceia · como afiar e cuidar da faca · organização de geladeira de chef · cacio e pepe · bacalhau de Natal no forno.
