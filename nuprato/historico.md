@@ -311,3 +311,62 @@ Stories (nuprato/stories/2026-11-30): seg 11:10 s01 frase "Cozinha organizada, s
 Último número de post usado: 54. Últimas 3 capas: foto (52), texto gigante (53), foto (54). Grade: 54 foi escuro, o 55 abre claro.
 
 Ideias novas pro banco (linha nova): tábua de frios montada em casa · risoto de limão-siciliano com camarão · steak tartare? (cru: só com aviso de segurança, na dúvida não) · polvo na pressão · panna cotta · drinks sem álcool pra ceia · como afiar e cuidar da faca · organização de geladeira de chef · cacio e pepe · bacalhau de Natal no forno.
+
+## Medição da semana 30/11 a 06/12/2026 (tarefa de domingo 06/12)
+
+Fonte: Trypost (get-channel-insights e list-channel-publications, 30/11 a 06/12). Seguidores: 31 → 32 (+1). Alcance somado: 751 (semana anterior 178). Visualizações: 894 (antes 238). Curtidas: 15. Comentários: 0. Salvamentos: 4 (os primeiros da conta). Compartilhamentos: 1. Visitas ao perfil: 3. A volta do alcance veio dos reels do Seu Tião (máquina de vídeo, 15:08 todo dia útil), que entraram nesta semana.
+
+| Post | Formato | Alcance | Visualiz. | Curtidas | Coment. | Salv. | Compart. |
+|---|---|---|---|---|---|---|---|
+| Tilápia na air fryer (reel Seu Tião, 02/12) | reel | 226 | 265 | 5 | 0 | 3 | 0 |
+| Cuscuz sem cuscuzeira (reel Seu Tião, 04/12) | reel | 134 | 158 | 1 | 0 | 1 | 0 |
+| Strogonoff sem creme de leite (reel Seu Tião, 05/12) | reel | 118 | 130 | 1 | 0 | 0 | 0 |
+| Pizza de frigideira (reel Seu Tião, 03/12) | reel | 118 | 129 | 4 | 0 | 0 | 1 |
+| 48 salmão (foto, mecanismo) | carrossel | 10 | 16 | 1 | 0 | 0 | 0 |
+| 46 mise en place (foto) | carrossel | 10 | 13 | 0 | 0 | 0 | 0 |
+| 47 burrata (ficha + foto) | carrossel | 9 | 12 | 0 | 0 | 0 | 0 |
+| 49 carbonara (antes e depois) | carrossel | 8 | 15 | 0 | 0 | 0 | 0 |
+| 45 risoto mito | carrossel | 7 | 12 | 0 | 0 | 0 | 0 |
+| 50 filé ao vinho (foto) | carrossel | 5 | 9 | 1 | 0 | 0 | 0 |
+| 53 ovos turcos (texto gigante) | carrossel | 2 | 7 | 0 | 0 | 0 | 0 |
+| 52 ceia diferente (foto, comunidade) | carrossel | 2 | 3 | 1 | 0 | 0 | 0 |
+| 51 três técnicas (número) | carrossel | 2 | 4 | 1 | 0 | 0 | 0 |
+| 54 ossobuco (foto) | carrossel | saiu 06/12 17:40, sem dado ainda | | | | | |
+| Post de imagem da tilápia (06/12 01:30, fora do Trypost) | imagem | 0 | 0 | 0 | 0 | 0 | 0 |
+| Stories (12 com dado) | story | 6 a 13 cada | 6 a 15 | sem dado | 0 | sem dado | 0 |
+
+Melhor story: s08 capa do 50 (alcance 13, 15 visualizações), seguido da ficha s07 "Sem pinoli pro pesto?" (11).
+
+**Leitura:** reel segue sendo o único formato que leva a conta pra fora (118 a 226 contas por reel) e foi onde apareceram os primeiros salvamentos. No feed, a linha nova subiu o teto dos carrosséis (até 10 de alcance, antes o máximo era 4): os melhores foram mecanismo com foto (48), organização com foto (46), receita com ficha e foto (47) e antes e depois (49). Os piores foram número gigante (51), texto gigante com oferta no meio (53) e comunidade (52), todos com 2.
+
+**Decisão da semana 07/12 (4 semanas de dado):** capa de foto nas 5 posições escuras da grade (56 geladeira, 58 cogumelo, 60 tábua, 62 bacalhau, 64 faca), mecanismo com o que tem de novo (58), antes e depois (59 polvo), mito ou verdade (55 cacio e pepe) e foto do prato dentro das receitas de capa clara (57 risoto, 63 panna cotta). Cortado: capa de número gigante, pior do feed nas duas últimas semanas em que apareceu (37 e 51). Oferta só no card final e no story de sábado.
+
+## Semana 07/12 a 13/12/2026 (tarefa semanal de 06/12)
+
+Fotos geradas na Runway (Kairogen com 0 crédito; regra de crédito do Matheus de 01/12): nano-banana-pro, 3:4, 1K, 20 créditos cada. 9 imagens, 180 créditos: geladeira, risotocamarao, cogumelo, tabua, faca (v1 aprovadas), bacalhau v1 (reprovada: celular no canto) e v2, pannacotta v1 (reprovada: interface da câmera por cima) e v2. Saldo Runway: 837 antes, 657 depois. Arquivos em nuprato/tiktok/cenas/runway__cena__*.
+
+| Quando | Formato | Capa | Fundo da capa | Tema / gancho | Pasta no repo |
+|---|---|---|---|---|---|
+| Seg 07/12 12:40 | Carrossel 7 | carimbo VERDADE | creme | Cacio e pepe leva só 3 ingredientes | nuprato/posts/2026-12-07-55-cacio-e-pepe |
+| Seg 07/12 18:40 | Carrossel 7 com foto | foto (geladeira) | escuro | Geladeira de chef é organizada assim | nuprato/posts/2026-12-07-56-geladeira-de-chef |
+| Ter 08/12 14:31 | vaga | vídeo de receita do Matheus | | | |
+| Ter 08/12 18:40 | Carrossel 7 (foto no card 2) | ficha + pílula Jantar de terça | papel | Risoto de limão-siciliano com camarão | nuprato/posts/2026-12-08-57-risoto-limao-camarao |
+| Qua 09/12 12:40 | Carrossel 6 com foto | foto (cogumelo) | escuro | Tinha cogumelo, massa e meio limão (mecanismo) | nuprato/posts/2026-12-09-58-tinha-cogumelo |
+| Qua 09/12 18:40 | Carrossel 7 | antes e depois (duas fichas) | papel | Polvo macio sem passar a tarde no fogo (pressão) | nuprato/posts/2026-12-09-59-polvo-na-pressao |
+| Qui 10/12 14:31 | vaga | vídeo de receita do Matheus | | | |
+| Qui 10/12 18:40 | Carrossel 7 com foto | foto (tabua) | escuro | Tábua de frios que parece de festa | nuprato/posts/2026-12-10-60-tabua-de-frios |
+| Sex 11/12 12:40 | Carrossel 7 | texto gigante + pílula Dezembro | creme | Brinde sem álcool também é bonito (3 drinks pra ceia) | nuprato/posts/2026-12-11-61-drinks-sem-alcool |
+| Sex 11/12 18:40 | Carrossel 7 com foto | foto (bacalhau v2) | escuro | Bacalhau de Natal: testa antes do dia 24 | nuprato/posts/2026-12-11-62-bacalhau-de-natal |
+| Sáb 12/12 10:40 | Carrossel 7 (foto no card 2) | busca do Google | creme | Panna cotta fácil de fazer em casa (oferta no card 6) | nuprato/posts/2026-12-12-63-panna-cotta |
+| Sáb 12/12 14:31 | vaga | vídeo de receita do Matheus | | | |
+| Dom 13/12 17:40 | Carrossel 7 com foto | foto (faca) | escuro | Faca afiada: a técnica esquecida | nuprato/posts/2026-12-13-64-faca-afiada |
+
+Posts com foto (56, 57, 58, 60, 62, 63, 64) foram com `is_ai_generated`.
+
+Stories (nuprato/stories/2026-12-07): seg 11:10 s01 frase "Geladeira em ordem, jantar sem correria." · seg 17:10 s02 capa do 55 · ter 11:10 s03 ficha "Sem chalota?" (cebola roxa ou alho-poró) · ter 17:10 s04 capa do 57 · qua 11:10 s05 frase "Cogumelo, massa e limão? Já é jantar." · qua 17:10 s06 capa do 58 · qui 11:10 s07 ficha "Sem tomilho fresco?" (seco, um terço) · qui 17:10 s08 capa do 60 · sex 11:10 s09 frase "Na ceia, todo mundo brinda." · sex 17:10 s10 capa do 61 · sáb 09:10 s11 oferta com selo "Escolhe a sobremesa do sábado. A 1ª receita guiada é grátis." · sáb 18:10 s12 capa do 63 · dom 10:10 s13 ficha "Sem pecorino?" (parmesão) · dom 18:10 s14 frase "Planeja o jantar da semana hoje."
+
+Último número de post usado: 64. Últimas 3 capas: foto (62), busca (63), foto (64). Grade: 64 foi escuro, o 65 abre claro.
+
+Ideias do banco já usadas nesta semana: tábua de frios · risoto de limão-siciliano com camarão · polvo na pressão · panna cotta · drinks sem álcool pra ceia · como afiar e cuidar da faca · organização de geladeira de chef · cacio e pepe · bacalhau de Natal no forno.
+
+Ideias novas pro banco: steak tartare (só com aviso de segurança; na dúvida, não) · rabanada de brioche · peru ou chester sem ressecar (salmoura) · farofa de castanhas pra ceia · sobras da ceia que viram brunch (dia 26) · lentilha de Ano-Novo com linguiça · tiramisù · arroz de pato · cuscuz marroquino com legumes assados.
