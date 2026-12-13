@@ -370,3 +370,64 @@ Stories (nuprato/stories/2026-12-07): seg 11:10 s01 frase "Geladeira em ordem, j
 Ideias do banco já usadas nesta semana: tábua de frios · risoto de limão-siciliano com camarão · polvo na pressão · panna cotta · drinks sem álcool pra ceia · como afiar e cuidar da faca · organização de geladeira de chef · cacio e pepe · bacalhau de Natal no forno.
 
 Ideias novas pro banco: steak tartare (só com aviso de segurança; na dúvida, não) · rabanada de brioche · peru ou chester sem ressecar (salmoura) · farofa de castanhas pra ceia · sobras da ceia que viram brunch (dia 26) · lentilha de Ano-Novo com linguiça · tiramisù · arroz de pato · cuscuz marroquino com legumes assados.
+
+## Medição da semana 07/12 a 13/12/2026 (tarefa de domingo 13/12)
+
+Fonte: Trypost (get-channel-insights e list-channel-publications, 07/12 a 13/12). Seguidores: 32 → 33 (+1). Alcance somado: 3.350 (semana anterior 828). Visualizações: 3.852 (antes 975). Curtidas: 38. Comentários: 2. Salvamentos: 7. Compartilhamentos: 6. Visitas ao perfil: 1. O salto veio todo dos reels de Natal do Matheus com "Comenta RECEITA" (12 reels na semana).
+
+| Post | Formato | Alcance | Visualiz. | Curtidas | Coment. | Salv. | Compart. |
+|---|---|---|---|---|---|---|---|
+| Manjar de coco com calda de ameixa (reel, 12/12 12:01) | reel | 1.198 | 1.304 | 4 | 0 | 1 | 0 |
+| Bombom de morango de travessa (reel, 11/12 21:31) | reel | 1.058 | 1.264 | 17 | 0 | 3 | 5 |
+| Pudim de leite condensado (reel, 10/12) | reel | 263 | 278 | 1 | 0 | 0 | 0 |
+| Pavê de chocolate (reel, 11/12) | reel | 180 | 192 | 2 | 0 | 2 | 1 |
+| Farofa de Natal (reel, 12/12) | reel | 105 | 111 | 2 | 1 | 0 | 0 |
+| Arroz à grega (reel, 11/12) | reel | 104 | 116 | 4 | 0 | 0 | 0 |
+| Maionese de Natal (reel, 10/12) | reel | 102 | 112 | 1 | 0 | 1 | 0 |
+| Panetone trufado (reel, 12/12 21:31) | reel | 96 | 111 | 2 | 1 | 0 | 0 |
+| Ossobuco (reel, 13/12) | reel | 94 | 113 | 1 | 0 | 0 | 0 |
+| Pavê de pêssego (reel, 13/12, saiu hoje) | reel | 13 | 76 | 1 | 0 | 0 | 0 |
+| 62 bacalhau de Natal (foto) | carrossel | 3 | 9 | 0 | 0 | 0 | 0 |
+| 61 drinks sem álcool | carrossel | 3 | 4 | 1 | 0 | 0 | 0 |
+| 58 tinha cogumelo (foto) | carrossel | 3 | 11 | 0 | 0 | 0 | 0 |
+| 56 geladeira de chef (foto) | carrossel | 3 | 6 | 1 | 0 | 0 | 0 |
+| 55 cacio e pepe | carrossel | 3 | 7 | 1 | 0 | 0 | 0 |
+| 59 polvo na pressão | carrossel | 2 | 4 | 0 | 0 | 0 | 0 |
+| 57 risoto limão e camarão | carrossel | 2 | 5 | 0 | 0 | 0 | 0 |
+| 63 panna cotta | carrossel | 1 | 1 | 0 | 0 | 0 | 0 |
+| 60 tábua de frios (foto) | carrossel | 1 | 1 | 0 | 0 | 0 | 0 |
+| 64 faca afiada (foto) | carrossel | saiu 13/12 17:40, sem dado ainda | | | | | |
+| Stories (13 com dado) | story | 6 a 12 cada | 6 a 14 | sem dado | 0 | sem dado | 0 |
+
+Melhor story: s02 capa do 55 e s01 frase "Geladeira em ordem, jantar sem correria." (alcance 12 cada).
+
+**Leitura:** a conta saiu de 828 pra 3.350 de alcance só por causa dos reels de Natal com "Comenta RECEITA"; os dois que passaram de mil são sobremesa de travessa. Carrossel caiu: teto de 3 (a semana passada chegou a 10) e só seguidor vê. Nenhum formato de capa se destacou; foto, carimbo e texto empataram em 3. Sinal fraco demais pra cortar formato; o que dá pra tirar é que tema de Natal e sobremesa é o que o público está procurando agora.
+
+**Decisão da semana 14/12:** os 10 carrosséis entram no tema da ceia (semana antes do Natal), com metade sendo receita e sobremesa (67 tiramisù, 70 salada, 72 pavlova, 74 lentilha de Ano-Novo), pedido de comentário na anotação final ("comenta qual carne", "qual fruta") e sem repetir nenhum prato dos reels do Matheus da semana (peru, chester, pernil, lombo, bacalhoada, rabanada, salpicão, panetone, tronco, torta de nozes). Capa de foto nas 5 posições escuras. Recado pro Matheus: o feed segue servindo só pra quem já segue; o crescimento é reel.
+
+## Semana 14/12 a 20/12/2026 (tarefa semanal de 13/12)
+
+Kairogen com 0 crédito: fotos na Runway (regra de crédito do Matheus de 01/12), nano-banana-pro, 3:4, 1K, 20 créditos cada. 6 imagens, 120 créditos, nenhuma reprovada: mesaposta, tiramisu, ceiagrande, salada, pavlova, lentilha (v1). Saldo Runway: 544 antes, 424 depois. Arquivos em nuprato/tiktok/cenas/runway__cena__*.
+
+| Quando | Formato | Capa | Fundo da capa | Tema / gancho | Pasta no repo |
+|---|---|---|---|---|---|
+| Seg 14/12 12:40 | Carrossel 7 | carimbo MITO | creme | Selar a carne segura o suco | nuprato/posts/2026-12-14-65-selar-a-carne |
+| Seg 14/12 18:40 | Carrossel 7 com foto | foto (mesaposta) | escuro | Mesa de Natal bonita com o que já tem | nuprato/posts/2026-12-14-66-mesa-de-natal |
+| Ter 15/12 18:40 | Carrossel 7 (foto no card 2) | ficha + pílula Sobremesa da ceia | papel | Tiramisù sem ovo cru | nuprato/posts/2026-12-15-67-tiramisu |
+| Qua 16/12 12:40 | Carrossel 7 com foto | foto (ceiagrande) | escuro | A ceia era pra 6, agora vem 10 (mecanismo) | nuprato/posts/2026-12-16-68-ceia-pra-10 |
+| Qua 16/12 18:40 | Carrossel 7 | antes e depois (duas fichas) | papel | Acompanhamento em 5 minutos: cuscuz marroquino x arroz | nuprato/posts/2026-12-16-69-cuscuz-marroquino |
+| Qui 17/12 18:40 | Carrossel 7 com foto | foto (salada) | escuro | A salada que some primeiro da ceia | nuprato/posts/2026-12-17-70-salada-da-ceia |
+| Sex 18/12 12:40 | Carrossel 7 | busca do Google | creme | Como fazer a ceia sem passar o dia 24 na cozinha (dias 22, 23 e 24) | nuprato/posts/2026-12-18-71-ceia-sem-correria |
+| Sex 18/12 18:40 | Carrossel 7 com foto | foto (pavlova) | escuro | Pavlova, a sobremesa que impressiona | nuprato/posts/2026-12-18-72-pavlova |
+| Sáb 19/12 10:40 | Carrossel 7 | texto gigante + pílula Sábado antes do Natal | creme | Ceia pequena também é ceia (oferta no card 6) | nuprato/posts/2026-12-19-73-ceia-pequena |
+| Dom 20/12 17:40 | Carrossel 7 com foto | foto (lentilha) | escuro | Lentilha de Ano-Novo que não vira papa | nuprato/posts/2026-12-20-74-lentilha-ano-novo |
+
+Posts com foto (66, 67, 68, 70, 72, 74) foram com `is_ai_generated`. Reels do Matheus já agendados na mesma semana (12:00 e 19:30 de seg a qui e 21:30 de dom e seg): não mexidos.
+
+Stories (nuprato/stories/2026-12-14): seg 11:10 s01 frase "Ceia boa começa antes do dia 24." · seg 17:10 s02 capa do 65 · ter 11:10 s03 ficha "Sem creme de leite fresco?" (creme de lata gelado sem soro) · ter 17:10 s04 capa do 67 · qua 11:10 s05 frase "Vem mais gente? A receita vai junto." · qua 17:10 s06 capa do 68 · qui 11:10 s07 ficha "Sem castanha de caju?" (amêndoa ou nozes tostadas) · qui 17:10 s08 capa do 70 · sex 11:10 s09 frase "Divide a ceia em 3 dias." · sex 17:10 s10 capa do 71 · sáb 09:10 s11 oferta com selo "Escolhe o prato da sua ceia. A 1ª receita guiada é grátis." · sáb 18:10 s12 capa do 73 · dom 10:10 s13 ficha "Sem amido de milho pro merengue?" · dom 18:10 s14 frase "Última semana antes da ceia."
+
+Último número de post usado: 74. Últimas 3 capas: foto (72), texto gigante (73), foto (74). Grade: 74 foi escuro, o 75 abre claro.
+
+Ideias do banco já usadas nesta semana: lentilha de Ano-Novo com linguiça · cuscuz marroquino com legumes assados · ceia pra pouca gente.
+
+Ideias novas pro banco: sobras da ceia que viram brunch (dia 26) · arroz de pato · tiramisù salgado? (não) · espumante sem álcool e brinde de Ano-Novo · mesa de Réveillon branca · bacalhau desfiado de sobra em bolinho de forno · farofa de castanhas · steak tartare (só com aviso de segurança; na dúvida, não).
