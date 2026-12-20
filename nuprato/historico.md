@@ -431,3 +431,61 @@ Stories (nuprato/stories/2026-12-14): seg 11:10 s01 frase "Ceia boa começa ante
 Ideias do banco já usadas nesta semana: lentilha de Ano-Novo com linguiça · cuscuz marroquino com legumes assados · ceia pra pouca gente.
 
 Ideias novas pro banco: sobras da ceia que viram brunch (dia 26) · arroz de pato · tiramisù salgado? (não) · espumante sem álcool e brinde de Ano-Novo · mesa de Réveillon branca · bacalhau desfiado de sobra em bolinho de forno · farofa de castanhas · steak tartare (só com aviso de segurança; na dúvida, não).
+
+## Medição da semana 14/12 a 20/12/2026 (tarefa de domingo 20/12)
+
+Fonte: Trypost (get-channel-insights e list-channel-publications, 14/12 a 20/12). Seguidores: 33 → 108 (+75). Alcance somado: 13.858 (semana anterior 5.666 pela mesma ferramenta). Visualizações: 16.157 (antes 6.430). Curtidas: 160. Comentários: 15. Salvamentos: 89. Compartilhamentos: 26. Visitas ao perfil: 4. O salto veio dos reels do Matheus com a receita completa na legenda ("Receita completa ... aqui na legenda, salva pra ..."), 17 reels na semana.
+
+| Post | Formato | Alcance | Visualiz. | Curtidas | Coment. | Salv. | Compart. |
+|---|---|---|---|---|---|---|---|
+| Pernil com abacaxi (reel, 17/12 12:01) | reel | 6.399 | 7.121 | 53 | 6 | 28 | 6 |
+| Bacalhoada (reel, 16/12 12:01) | reel | 4.299 | 5.354 | 71 | 2 | 54 | 15 |
+| Torta de nozes (reel "Comenta RECEITA", 13/12 21:31) | reel | 535 | 621 | 6 | 2 | 2 | 1 |
+| Picanha no forno (reel, 18/12) | reel | 434 | 481 | 4 | 0 | 0 | 2 |
+| Peru de Natal (reel, 17/12) | reel | 385 | 400 | 2 | 0 | 0 | 0 |
+| Chester (reel, 16/12) | reel | 377 | 469 | 5 | 0 | 1 | 2 |
+| Outros 11 reels | reel | 56 a 159 | 68 a 190 | 0 a 3 | 0 a 2 | 0 a 2 | 0 |
+| 66 mesa de Natal (foto) | carrossel | 9 | 17 | 1 | 0 | 0 | 0 |
+| 70 salada da ceia (foto) | carrossel | 7 | 13 | 0 | 0 | 0 | 0 |
+| 68 ceia pra 10 (foto, mecanismo) | carrossel | 7 | 13 | 1 | 0 | 0 | 0 |
+| 67 tiramisù (ficha + foto) | carrossel | 6 | 17 | 0 | 0 | 0 | 0 |
+| 65 selar a carne (MITO) | carrossel | 6 | 8 | 1 | 0 | 0 | 0 |
+| 69 cuscuz marroquino (antes e depois) | carrossel | 5 | 10 | 0 | 0 | 0 | 0 |
+| 72 pavlova (foto) | carrossel | 4 | 6 | 0 | 0 | 0 | 0 |
+| 71 ceia sem correria (busca) | carrossel | 4 | 10 | 0 | 0 | 0 | 0 |
+| 73 ceia pequena (texto gigante, oferta) | carrossel | 3 | 5 | 1 | 0 | 0 | 0 |
+| 74 lentilha (foto) | carrossel | saiu 20/12 17:40, sem dado ainda | | | | | |
+| Stories (12 com dado) | story | 6 a 13 cada | 6 a 16 | sem dado | 0 | sem dado | 0 |
+
+Melhor story: s09 frase "Divide a ceia em 3 dias." (alcance 13), seguido de s10 capa do 71 (12).
+
+**Leitura:** a conta mais que triplicou em seguidores numa semana, tudo pelos reels com receita na legenda; os dois de cima juntam 82 salvamentos (92% do total). Carrossel subiu um pouco (3 a 9, antes 1 a 3) mas segue só pra seguidor. No feed, capa de foto com tema de receber (66, 70, 68) ficou em cima; texto gigante com oferta (73) de novo no fundo, pela terceira vez.
+
+**Decisão da semana 21/12:** levar o formato vencedor dos reels pro feed: receita completa na legenda, ficha com quantidades dentro do carrossel e "salva" na anotação. Capa de foto nas 5 posições escuras (76 brie, 78 faltou no dia 24, 80 molho, 82 affogato, 84 mesa de Réveillon). Nenhum prato dos reels do Matheus da semana (abacaxi com costelinha, salmão recheado, frango desossado, fraldinha recheada, costela recheada). Texto gigante só uma vez (83), com foto no card 2 pra não ficar só texto. Recado pro Matheus: o crescimento é reel com receita na legenda; vale manter esse formato todo dia.
+
+## Semana 21/12 a 27/12/2026 (tarefa semanal de 20/12)
+
+Kairogen com 0 crédito: fotos na Runway (regra de crédito do Matheus de 01/12), nano-banana-pro, 3:4, 1K, 20 créditos cada. 7 imagens, 140 créditos, nenhuma reprovada: brie, despensa, cheesecake, molho, affogato, croque, reveillon (v1). Saldo Runway: 2.031 antes, 1.891 depois. Arquivos em nuprato/tiktok/cenas/runway__cena__*.
+
+| Quando | Formato | Capa | Fundo da capa | Tema / gancho | Pasta no repo |
+|---|---|---|---|---|---|
+| Seg 21/12 12:40 | Carrossel 7 | carimbo MITO | creme | Salgar a carne na véspera resseca (salga a seco) | nuprato/posts/2026-12-21-75-salgar-na-vespera |
+| Seg 21/12 18:40 | Carrossel 7 com foto | foto (brie) | escuro | Entrada da ceia em 15 minutos: brie assado com mel e nozes | nuprato/posts/2026-12-21-76-brie-assado |
+| Ter 22/12 18:40 | Carrossel 7 | antes e depois (duas fichas) | papel | O purê de sempre e o de restaurante | nuprato/posts/2026-12-22-77-pure-de-restaurante |
+| Qua 23/12 12:40 | Carrossel 7 com foto | foto (despensa) | escuro | Dia 24, mercado fechado e faltou um ingrediente (mecanismo) | nuprato/posts/2026-12-23-78-faltou-no-dia-24 |
+| Qua 23/12 18:40 | Carrossel 7 (foto no card 2) | ficha + pílula Sobremesa da ceia | papel | Cheesecake sem forno | nuprato/posts/2026-12-23-79-cheesecake-sem-forno |
+| Qui 24/12 18:40 | Carrossel 7 com foto | foto (molho) | escuro | Não lava a assadeira: o molho tá aí | nuprato/posts/2026-12-24-80-molho-da-assadeira |
+| Sex 25/12 12:40 | Carrossel 7 | busca do Google | creme | Quanto tempo a comida da ceia pode ficar fora da geladeira (2 horas) | nuprato/posts/2026-12-25-81-comida-fora-da-geladeira |
+| Sex 25/12 18:40 | Carrossel 7 com foto | foto (affogato) | escuro | A sobremesa de Natal pro calor: affogato | nuprato/posts/2026-12-25-82-affogato |
+| Sáb 26/12 10:40 | Carrossel 7 (foto no card 2) | texto gigante + pílula Sábado depois do Natal | creme | Brunch do dia 26: croque monsieur (oferta no card 6) | nuprato/posts/2026-12-26-83-brunch-do-dia-26 |
+| Dom 27/12 17:40 | Carrossel 7 com foto | foto (reveillon) | escuro | Mesa de Réveillon branca e dourada | nuprato/posts/2026-12-27-84-mesa-de-reveillon |
+
+Posts com foto (76, 78, 79, 80, 82, 83, 84) foram com `is_ai_generated`. Todas as legendas de receita levam a receita completa. Reels do Matheus já agendados na mesma semana (16:00 de seg a sex): não mexidos.
+
+Stories (nuprato/stories/2026-12-21): seg 11:10 s01 frase "A ceia é quinta. Ainda dá tempo." · seg 17:10 s02 capa do 75 · ter 11:10 s03 ficha "Sem vinho pro molho do assado?" (caldo + vinagre de vinho) · ter 17:10 s04 capa do 77 · qua 11:10 s05 frase "Confere a lista da ceia hoje." · qua 17:10 s06 capa do 78 · qui 11:10 s07 ficha "Sem cream cheese pro cheesecake?" (mascarpone) · qui 17:10 s08 capa do 80 · sex 11:10 s09 frase "Hoje a cozinha pode descansar." (Natal) · sex 17:10 s10 capa do 81 · sáb 09:10 s11 oferta com selo "Escolhe o prato do Réveillon. A 1ª receita guiada é grátis." · sáb 18:10 s12 capa do 83 · dom 10:10 s13 ficha "Sem gruyère pro croque?" (muçarela + parmesão) · dom 18:10 s14 frase "Réveillon é quinta. Bora planejar."
+
+Último número de post usado: 84. Últimas 3 capas: foto (82), texto gigante (83), foto (84). Grade: 84 foi escuro, o 85 abre claro.
+
+Ideias do banco já usadas nesta semana: sobras da ceia que viram brunch (dia 26) · mesa de Réveillon branca.
+
+Ideias novas pro banco: lentilha já foi; espumante sem álcool e brinde de Ano-Novo · ceia de Réveillon leve (peixe assado) · salpicão já saiu em reel (não usar) · bolinho de bacalhau de forno · como gelar bebida rápido pro dia 31 · sobremesa de Ano-Novo com romã · cardápio da primeira semana de janeiro (volta à rotina, alto padrão).
